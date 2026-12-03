@@ -127,7 +127,6 @@ export function ContactForm() {
           name="message"
           rows={6}
           required
-          minLength={20}
           placeholder="Tell me what you’re working toward and what is getting in the way."
         />
         <ValidationError
