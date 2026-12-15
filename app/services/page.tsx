@@ -5,7 +5,11 @@ import { ServiceIcon } from "@/components/icons";
 import { services } from "@/lib/services";
 import { bookingHref } from "@/site.config";
 
-export const metadata: Metadata = { title: "Services", description: "AI-powered digital marketing services tailored to your business goals, audience, and budget." };
+export const metadata: Metadata = {
+  title: { absolute: "AI Digital Marketing Services | Digital Nisal Nepal" },
+  description: "Explore AI digital marketing services from Digital Nisal, including strategy, SEO, content, ads and automation tailored to your business goals and budget.",
+  alternates: { canonical: "/services" },
+};
 
 export default function Services() {
   const faqs = [
@@ -17,8 +21,8 @@ export default function Services() {
   return <>
     <section className="page-hero"><div className="container narrow">
       <p className="eyebrow">Services</p>
-      <h1>AI-powered marketing built around <em>your business.</em></h1>
-      <p>Get the strategy, tools, and support you need to attract customers and market your business with more confidence.</p>
+      <h1>AI digital marketing services built around <em>your business.</em></h1>
+      <p>Get practical AI-powered strategy, tools, and support to attract customers and market your business with more confidence.</p>
       <a className="button" href={bookingHref}>Book a Free Consultation Call <ArrowRight size={18}/></a>
     </div></section>
     <section className="section"><div className="container service-detail-list">{services.map((service, index) => <article id={service.slug} key={service.slug} className="service-detail">
@@ -27,7 +31,7 @@ export default function Services() {
       <div><h3>The problem it solves</h3><p>{service.problem}</p><h3>What may be included</h3><ul>{service.activities.map((activity) => <li key={activity}><Check/>{activity}</li>)}</ul><h3>How it helps</h3><p>{service.goal}</p></div>
     </article>)}</div></section>
     <section className="section section-navy"><div className="container process-grid">
-      <div><p className="eyebrow eyebrow-light">How it works</p><h2>Support that fits your goals and resources.</h2><p>We can focus on strategy, implementation, improvement, or the right mix for your business.</p></div>
+      <div><p className="eyebrow eyebrow-light">How it works</p><h2>Support that fits your goals and resources.</h2><p>We can focus on strategy, implementation, improvement, or the right mix for your business. If you are new to the topic, read the <a href="/blog/ai-powered-digital-marketing-training-nepal-beginners-guide">beginner’s guide to AI-powered digital marketing</a>.</p></div>
       <ol className="process-list">{["Understand your business", "Choose the right priorities", "Put the plan into action", "Review and improve"].map((step, index) => <li key={step}><span>0{index + 1}</span><p>{step}</p></li>)}</ol>
     </div></section>
     <section className="section"><div className="container faq-layout">
