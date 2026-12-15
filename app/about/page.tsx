@@ -3,8 +3,8 @@ import { Check, Eye, Gauge, RefreshCcw, Scale } from "lucide-react";
 import { ConsultationCta } from "@/components/cta";
 
 export const metadata: Metadata = {
-  title: { absolute: "About Nisal Shrestha | AI Marketing Expert in Nepal" },
-  description: "Meet Nisal Shrestha of Digital Nisal. Learn how his practical AI marketing approach helps small and medium-sized businesses plan, reach customers and improve results.",
+  title: { absolute: "Nisal Shrestha | AI Powered Marketing Expert in Nepal" },
+  description: "Meet Nisal Shrestha, an AI-powered marketing expert at Digital Nisal. Learn how his practical approach helps businesses reach customers and improve marketing.",
   alternates: { canonical: "/about" },
 };
 
@@ -25,7 +25,7 @@ export default function About() {
     <section className="page-hero"><div className="container narrow">
       <p className="eyebrow">About me</p>
       <h1>Meet Nisal Shrestha, your <em>AI marketing partner.</em></h1>
-      <p>I’m Nisal Shrestha, an AI marketing expert helping small and medium-sized businesses attract customers, improve their online presence, and use AI in practical ways.</p>
+      <p>I’m Nisal Shrestha, an AI-powered marketing expert helping small and medium-sized businesses attract customers, improve their online presence, and use AI in practical ways.</p>
     </div></section>
     <section className="section"><div className="container two-col">
       <div><p className="eyebrow">Who I help</p><h2>For business owners who need clarity, not more complexity.</h2></div>
