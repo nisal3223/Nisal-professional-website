@@ -3,8 +3,9 @@ import { Check, Eye, Gauge, RefreshCcw, Scale } from "lucide-react";
 import { ConsultationCta } from "@/components/cta";
 
 export const metadata: Metadata = {
-  title: "About Me",
-  description: "Meet Nisal Shrestha and learn about his clear, practical approach to AI-powered digital marketing.",
+  title: { absolute: "About Nisal Shrestha | AI Marketing Expert in Nepal" },
+  description: "Meet Nisal Shrestha of Digital Nisal. Learn how his practical AI marketing approach helps small and medium-sized businesses plan, reach customers and improve results.",
+  alternates: { canonical: "/about" },
 };
 
 export default function About() {
@@ -23,12 +24,12 @@ export default function About() {
   return <>
     <section className="page-hero"><div className="container narrow">
       <p className="eyebrow">About me</p>
-      <h1>Clear digital marketing for <em>busy business owners.</em></h1>
+      <h1>Meet Nisal Shrestha, your <em>AI marketing partner.</em></h1>
       <p>I’m Nisal Shrestha, an AI marketing expert helping small and medium-sized businesses attract customers, improve their online presence, and use AI in practical ways.</p>
     </div></section>
     <section className="section"><div className="container two-col">
       <div><p className="eyebrow">Who I help</p><h2>For business owners who need clarity, not more complexity.</h2></div>
-      <div className="prose-intro"><p>You may be spending time on marketing without knowing what is working, which channels matter, or which AI tools are worth using.</p><p>I help you choose the right priorities and build a plan that fits your goals, audience, budget, and current stage.</p></div>
+      <div className="prose-intro"><p>You may be spending time on marketing without knowing what is working, which channels matter, or which AI tools are worth using.</p><p>I help you choose the right priorities and build a plan that fits your goals, audience, budget, and current stage. See the <a href="/services">AI marketing services</a> I offer.</p></div>
     </div></section>
     <section className="section section-soft"><div className="container">
       <div className="section-heading"><p className="eyebrow">My approach</p><h2>Good strategy first. AI where it helps.</h2><p>I combine proven marketing principles with useful AI tools. This keeps your marketing focused, efficient, and connected to real business goals.</p></div>
