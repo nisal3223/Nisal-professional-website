@@ -18,7 +18,7 @@ export function SiteHeader() {
   }, [open]);
   return <header className="site-header">
     <div className="container nav-wrap">
-      <a href="/" className="brand" aria-label="Digital Nisal home"><img className="brand-logo" src="/digital-nisal-logo.png" alt="Digital Nisal" width="2048" height="768"/></a>
+      <a href="/" className="brand" aria-label="Digital Nisal home"><img className="brand-logo" src="/digital-nisal-logo-352.webp" alt="Digital Nisal" width="352" height="117" decoding="async"/></a>
       <nav className="desktop-nav" aria-label="Main navigation">
         {siteConfig.navigation.map((item) => <a key={item.href} href={item.href} aria-current={pathname === item.href ? "page" : undefined}>{item.label}</a>)}
       </nav>
