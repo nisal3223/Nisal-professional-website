@@ -3,14 +3,18 @@ import { CalendarCheck, Mail, MapPin } from "lucide-react";
 import { ContactForm } from "@/components/contact-form";
 import { bookingHref, siteConfig } from "@/site.config";
 
-export const metadata: Metadata = { title: "Contact", description: "Book a free consultation and get a customized digital marketing plan for your business." };
+export const metadata: Metadata = {
+  title: { absolute: "Contact Digital Nisal | AI Marketing Consultation" },
+  description: "Looking for help with AI marketing? Contact Digital Nisal to discuss your business goals and request a free consultation with a practical marketing plan.",
+  alternates: { canonical: "/contact" },
+};
 
 export default function Contact() {
   return <>
     <section className="page-hero page-hero-small"><div className="container narrow">
       <p className="eyebrow">Let’s talk</p>
       <h1>Get a clear plan for your <em>next marketing move.</em></h1>
-      <p>Tell me about your business, your goals, and the marketing challenge you want to solve.</p>
+      <p>Looking for help with AI marketing? Tell me about your business, your goals, and the marketing challenge you want to solve. You can also explore my <a href="/services">AI marketing services</a> before getting in touch.</p>
     </div></section>
     <section id="consultation" className="section"><div className="container contact-layout">
       <aside>
