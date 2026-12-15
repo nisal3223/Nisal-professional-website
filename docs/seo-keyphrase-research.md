@@ -1,21 +1,25 @@
 # Five-keyphrase SEO research — Digital Nisal
 
-**Date:** 2026-12-15  
-**Website:** https://www.nisalshrestha.com.np  
-**Audience:** Small and medium-sized businesses in Nepal and international markets; beginners seeking AI marketing guidance.
+**Updated:** 2026-12-15
 
-## Method
+**Website:** https://www.nisalshrestha.com.np
 
-I compared the site's current services and article topics with the wording shown by Google Autocomplete on 2026-12-15. Autocomplete suggestions support topic relevance but **do not establish search volume, ranking difficulty, or conversions**. The selected phrases are targets to test with Google Search Console query data as it becomes available.
+**Source:** Five phrases supplied by Nisal Shrestha, evaluated against the live site's existing content and Google Autocomplete suggestions on 2026-12-15.
 
-| Keyphrase | Intent | Best existing page | Selection evidence and use |
+## Intent and page mapping
+
+| User-provided keyphrase | Search intent | Current page fit | Recommendation |
 | --- | --- | --- | --- |
-| **AI powered marketing expert** | Find a specialist | [Homepage](https://www.nisalshrestha.com.np/) | The site's primary positioning and current homepage SEO title already use this phrase. Keep the homepage as its main target. |
-| **digital marketing services in nepal** | Compare service providers | [Services](https://www.nisalshrestha.com.np/services) | Google Autocomplete suggested this wording from “digital marketing consultant Nepal.” The services page explains relevant offerings; use naturally in supporting copy only where accurate. |
-| **seo services nepal** | Find SEO help | [SEO and content service](https://www.nisalshrestha.com.np/services#seo-content) | Google Autocomplete suggested “seo services nepal” from “SEO services Nepal.” The existing SEO and content section is the closest match. |
-| **AI powered digital marketing for beginners** | Learn the basics | [Beginner's guide](https://www.nisalshrestha.com.np/blog/ai-powered-digital-marketing-training-nepal-beginners-guide) | Matches the published guide's title, introduction, and SEO focus. Avoid competing with the services page for this informational query. |
-| **marketing automation for small business** | Explore a solution | [Email and automation service](https://www.nisalshrestha.com.np/services#email-automation) | Google Autocomplete returned closely related suggestions including “marketing automation tools for small business” and “ai marketing automation for small businesses.” The existing service section is relevant. |
+| **Digital Marketing Course in Nepal – Learn with AI Tools** | Find or enroll in a course in Nepal | **No course page**; the site currently describes marketing services and has an educational blog article | Keep as a candidate for one future course landing page **only if a real course is offered**. The shorter query “digital marketing course in nepal” appeared in Google Autocomplete. |
+| **Best Digital Marketing Course in Nepal for Beginners** | Compare beginner courses | **No course comparison or course page** | Do not claim “best” without a defensible comparison and evidence. If a course launches, explain its beginner curriculum, format, price and outcomes factually. |
+| **AI-Powered Digital Marketing Training in Nepal** | Learn about AI marketing training | [Published beginner's guide](https://www.nisalshrestha.com.np/blog/ai-powered-digital-marketing-training-nepal-beginners-guide) | This phrase matches the guide's H1 and subject. Keep the article as the informational target; it does **not** claim that Digital Nisal sells a course. |
+| **Learn Digital Marketing from Scratch – Complete Beginner's Guide** | Find step-by-step beginner instruction | [Published beginner's guide](https://www.nisalshrestha.com.np/blog/ai-powered-digital-marketing-training-nepal-beginners-guide), **partial fit** | The article covers starting AI-powered marketing, but is not a complete general course. “learn digital marketing from scratch” appeared in Google Autocomplete. A separate guide would need genuinely broader content. |
+| **Online Digital Marketing Course in Nepal – Practical AI Training** | Find an online course | **No online-course page** | Use only after an online course exists, with real delivery details. “online digital marketing course in nepal” appeared in Google Autocomplete. |
 
-## Next validation step
+## Keyword cluster and next steps
 
-After Search Console accumulates search data, compare impressions, clicks, and queries for these pages. Adjust page copy only when actual queries and user intent support a change. Do not treat the Autocomplete evidence as a traffic forecast.
+1. Phrases 1, 2 and 5 share **commercial course intent**. If Digital Nisal launches a course, target them with **one** useful course page instead of three near-duplicate pages.
+2. Phrase 3 is the clearest match for the **existing article**. Phrase 4 may inspire another comprehensive beginner guide, but should not be forced into the current article.
+3. Review Google Search Console query impressions and clicks once data is available. Autocomplete is only a wording signal; it does **not** prove search volume, ranking difficulty, traffic potential or course demand.
+
+No new course offering, credential, price or outcome is asserted by this research document.
