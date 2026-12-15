@@ -1,5 +1,16 @@
+import type { Metadata } from "next";
 import { ArrowRight, BarChart3, Bot, Check, Clock3, Layers3, Route } from "lucide-react";
 import { ConsultationCta } from "@/components/cta"; import { ServiceIcon } from "@/components/icons"; import { posts } from "@/lib/posts"; import { services } from "@/lib/services"; import { bookingHref } from "@/site.config";
+
+export const metadata: Metadata = {
+  title: { absolute: "Digital Nisal | AI Powered Marketing Expert in Nepal" },
+  description: "Digital Nisal helps small and medium businesses in Nepal and worldwide grow revenue with practical AI powered marketing strategies, tools and support.",
+  openGraph: {
+    title: "Digital Nisal | AI Powered Marketing Expert in Nepal",
+    description: "Digital Nisal helps small and medium businesses in Nepal and worldwide grow revenue with practical AI powered marketing strategies, tools and support.",
+  },
+};
+
 const challenges = [{ icon: BarChart3, text: "Inconsistent leads and sales" }, { icon: Clock3, text: "Marketing that takes time without clear results" }, { icon: Bot, text: "Uncertainty about choosing and using AI tools" }, { icon: Layers3, text: "Limited marketing resources" }, { icon: Route, text: "Too many channels and no clear priority" }];
 export default function Home() { return <>
  <section className="hero"><div className="container hero-grid"><div><p className="eyebrow">AI-powered marketing for growing businesses</p><h1>Grow Your Business with <em>Smarter Digital Marketing</em></h1><p className="hero-copy">I help small and medium-sized businesses attract qualified customers, build a stronger online presence, and make marketing easier to manage.</p><div className="button-row"><a className="button" href={bookingHref}>Book a Free Consultation Call <ArrowRight size={18}/></a><a className="button button-secondary" href="/services">Explore My Services</a></div><p className="hero-note"><Check size={17}/> A practical plan tailored to your goals, audience, and budget.</p></div><div className="hero-portrait-card"><img src="/nisal-shrestha-portrait.png" alt="Portrait of Nisal Shrestha, AI marketing expert" width="1230" height="1278" fetchPriority="high"/><div className="portrait-caption"><strong>Nisal Shrestha</strong><span>AI Marketing Expert</span></div></div></div></section>
