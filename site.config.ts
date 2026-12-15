@@ -4,7 +4,7 @@ export const siteConfig = {
   role: "AI Marketing Expert",
   location: "Indryani, Sanagaun",
   email: "nisalshrestha3223@gmail.com",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://digital-nisal-ai-marketing.shadygourd32.chatgpt.site",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://www.nisalshrestha.com.np",
   bookingUrl: process.env.NEXT_PUBLIC_BOOKING_URL || "",
   photo: "",
   personalStory: "",
